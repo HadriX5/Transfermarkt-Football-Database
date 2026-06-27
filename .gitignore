@@ -1,0 +1,4 @@
+# Dataset files — excluded from the repository because of GitHub's file-size limits.
+# Download them separately and place them in the project root (see README.md).
+*.csv
+copia_transfermarkt_completa.sql
